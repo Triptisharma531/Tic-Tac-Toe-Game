@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tic-tac-toe-game"
+version = "1.0.0"
+description = "A command-line Tic Tac Toe game with an unbeatable minimax AI."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.scripts]
+tictactoe = "tic_tac_toe.cli:main"
+
+[tool.setuptools]
+packages = ["tic_tac_toe"]
