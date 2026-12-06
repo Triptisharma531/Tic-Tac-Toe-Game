@@ -50,7 +50,7 @@ tic-tac-toe-game/
 ### Run the game
 
 ```bash
-git clone https://github.com/<Triptisharma531>/tic-tac-toe-game.git
+git clone https://github.com/Triptisharma531/tic-tac-toe-game.git
 cd tic-tac-toe-game
 python main.py
 ```
